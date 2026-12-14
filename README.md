@@ -220,6 +220,7 @@ Keep evidence about what happened, where it came from, and how it changed.
 * [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) [![Stars](https://img.shields.io/github/stars/Unstructured-IO/unstructured.svg)](https://github.com/Unstructured-IO/unstructured) - Foundational parsing layer for complex documents.
 * [Unstructured-IO](https://github.com/Unstructured-IO) - Broader ecosystem for turning documents into structured formats.
 * [Unstructured-IO/unstructured-eval-metrics](https://github.com/Unstructured-IO/unstructured-eval-metrics) [![Stars](https://img.shields.io/github/stars/Unstructured-IO/unstructured-eval-metrics.svg)](https://github.com/Unstructured-IO/unstructured-eval-metrics) - Evaluation layer for parsing quality.
+* [ljm2002cn/automation-packs](https://github.com/ljm2002cn/automation-packs) [![Stars](https://img.shields.io/github/stars/ljm2002cn/automation-packs.svg)](https://github.com/ljm2002cn/automation-packs) - Minimal stdlib-only CSV cleaner CLI that de-duplicates rows by a chosen key and drops blank rows before ingest; single-file scope only, no multi-file merge.
 
 ### Semantic indexing and retrieval
 
